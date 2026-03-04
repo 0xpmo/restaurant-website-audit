@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">PlateCheck brand mark</title>
+  <desc id="desc">Circular plate-inspired mark with an integrated check and monogram styling.</desc>
+  <defs>
+    <linearGradient id="platecheckGradient" x1="16" x2="112" y1="16" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c8663c" />
+      <stop offset="1" stop-color="#7b3218" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="34" fill="#f6eee1" />
+  <circle cx="64" cy="64" r="43" fill="url(#platecheckGradient)" />
+  <circle cx="64" cy="64" r="31" fill="#f6eee1" />
+  <path
+    d="M45 60h18c8.2 0 14 4.9 14 12.6S71.2 85 63 85H45z"
+    fill="#20130d"
+  />
+  <path
+    d="M58 68h5.8c3.1 0 5.1 1.7 5.1 4.6s-2 4.6-5.1 4.6H58z"
+    fill="#f6eee1"
+  />
+  <path
+    d="M80.5 44.5l-16 16.5-6.6-6.5-5.8 5.8 12.4 12.2 21.8-22.6z"
+    fill="#2f5f45"
+  />
+</svg>

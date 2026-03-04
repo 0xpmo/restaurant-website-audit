@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" role="img" aria-labelledby="title desc">
+  <title id="title">PlateCheck sample preview illustration</title>
+  <desc id="desc">Stylized browser window showing a conversion score and two findings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="60" x2="780" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5eee3" />
+      <stop offset="1" stop-color="#eee2d1" />
+    </linearGradient>
+    <linearGradient id="cta" x1="100" y1="490" x2="760" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b25833" />
+      <stop offset="1" stop-color="#7e341a" />
+    </linearGradient>
+  </defs>
+  <rect width="860" height="620" rx="36" fill="url(#bg)" />
+  <rect x="58" y="56" width="744" height="508" rx="26" fill="#fffaf3" stroke="#d6c7b4" />
+  <rect x="58" y="56" width="744" height="54" rx="26" fill="#f2e8dd" stroke="#d6c7b4" />
+  <circle cx="92" cy="83" r="8" fill="#d29b82" />
+  <circle cx="117" cy="83" r="8" fill="#d7bba1" />
+  <circle cx="142" cy="83" r="8" fill="#9fb39b" />
+  <text x="176" y="89" fill="#7c695b" font-family="Arial, sans-serif" font-size="18">platecheck preview</text>
+
+  <rect x="98" y="136" width="276" height="130" rx="18" fill="#eef4ef" stroke="#cfd9d1" />
+  <text x="120" y="167" fill="#4e684c" font-family="Arial, sans-serif" font-size="18" font-weight="700">CONVERSION SCORE</text>
+  <text x="120" y="219" fill="#2f5f45" font-family="Georgia, serif" font-size="64" font-weight="700">92</text>
+  <text x="194" y="219" fill="#2f5f45" font-family="Georgia, serif" font-size="40" font-weight="700">/100</text>
+  <text x="120" y="244" fill="#667764" font-family="Arial, sans-serif" font-size="15">A • STRONG FOUNDATION</text>
+
+  <text x="98" y="305" fill="#2a1a13" font-family="Georgia, serif" font-size="36" font-weight="700">Top issues detected</text>
+
+  <rect x="98" y="324" width="664" height="74" rx="14" fill="#fff8ef" stroke="#dbcdb9" />
+  <text x="122" y="353" fill="#8a3d1f" font-family="Arial, sans-serif" font-size="18" font-weight="700">01</text>
+  <text x="170" y="353" fill="#2a1a13" font-family="Arial, sans-serif" font-size="20" font-weight="700">Trust proof is too light near conversion actions</text>
+  <text x="170" y="379" fill="#7b6a5e" font-family="Arial, sans-serif" font-size="16">Missing review count and signature-item proof near the first CTA.</text>
+
+  <rect x="98" y="410" width="664" height="74" rx="14" fill="#fff8ef" stroke="#dbcdb9" />
+  <text x="122" y="439" fill="#8a3d1f" font-family="Arial, sans-serif" font-size="18" font-weight="700">02</text>
+  <text x="170" y="439" fill="#2a1a13" font-family="Arial, sans-serif" font-size="20" font-weight="700">Takeout speed value is not obvious above the order CTA</text>
+  <text x="170" y="465" fill="#7b6a5e" font-family="Arial, sans-serif" font-size="16">Add pickup timing language before “Order Online”.</text>
+
+  <rect x="98" y="506" width="664" height="40" rx="12" fill="url(#cta)" />
+  <text x="430" y="532" fill="#fff7f0" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">UNLOCK FULL AUDIT FOR $29</text>
+</svg>
